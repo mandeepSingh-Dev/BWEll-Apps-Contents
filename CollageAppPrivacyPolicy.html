@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Collage Studio</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-callout: #eef2ff;
+      --border-color: #e2e8f0;
+      --border-callout: #c7d2fe;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.1);
+      --badge-green-bg: #dcfce7;
+      --badge-green-text: #166534;
+      --badge-amber-bg: #fef3c7;
+      --badge-amber-text: #92400e;
+      --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.06);
+      --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.06);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #0b0f19;
+        --bg-card: #111827;
+        --bg-subtle: #1e293b;
+        --bg-callout: rgba(79, 70, 229, 0.14);
+        --border-color: #1f2937;
+        --border-callout: rgba(99, 102, 241, 0.35);
+        --text-primary: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent: #818cf8;
+        --accent-soft: rgba(129, 140, 248, 0.15);
+        --badge-green-bg: rgba(22, 101, 52, 0.35);
+        --badge-green-text: #86efac;
+        --badge-amber-bg: rgba(146, 64, 14, 0.35);
+        --badge-amber-text: #fcd34d;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.7;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 60px;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 36px 40px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #4f46e5, #8b5cf6, #ec4899);
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-primary);
+    }
+
+    h1 {
+      font-size: clamp(1.7rem, 3.5vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin-bottom: 22px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .meta-item strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Privacy Highlights Grid */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .highlight-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .highlight-box h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--text-primary);
+    }
+
+    .highlight-box p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* Main Document Body */
+    .doc-body {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 38px 42px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    section {
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 7px;
+      border-radius: 7px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 18px 0 8px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px 22px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    .url-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      color: var(--text-primary);
+      word-break: break-all;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84em;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border-color);
+    }
+
+    /* Callouts */
+    .callout {
+      background: var(--bg-callout);
+      border: 1px solid var(--border-callout);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      margin: 16px 0 0;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .callout strong {
+      color: var(--accent);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 600;
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .badge-no {
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+    }
+
+    .badge-yes {
+      background: var(--badge-amber-bg);
+      color: var(--badge-amber-text);
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px 40px;
+      }
+      .hero-card, .doc-body {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Hero Banner -->
+    <div class="hero-card">
+      <div class="app-badge">
+        <span class="brand-icon">CS</span>
+        <span class="brand-name">Collage Studio</span>
+      </div>
+
+      <h1>Privacy Policy for Collage Studio</h1>
+      <p class="hero-subtitle">
+        We believe your photos belong solely to you. Learn how Collage Studio processes media 100% locally on your Android device and handles anonymous diagnostics and advertising.
+      </p>
+
+      <div class="meta-strip">
+        <div class="meta-item"><strong>Effective Date:</strong> October 24, 2024</div>
+        <div class="meta-item"><strong>Last Updated:</strong> October 24, 2024</div>
+        <div class="meta-item"><strong>Platform:</strong> Android (Google Play)</div>
+      </div>
+
+      <!-- Quick Summary Cards -->
+      <div class="highlights">
+        <div class="highlight-box">
+          <h4>100% On-Device Photos</h4>
+          <p>Your photos, edits, AI cutouts, and exports never leave your phone or touch external cloud servers.</p>
+        </div>
+        <div class="highlight-box">
+          <h4>No Account Required</h4>
+          <p>Use all creative tools immediately without signing up or sharing your name, email, or contacts.</p>
+        </div>
+        <div class="highlight-box">
+          <h4>Minimal Diagnostics</h4>
+          <p>Anonymous crash logs and device specs help us keep the app fast, stable, and bug-free.</p>
+        </div>
+        <div class="highlight-box">
+          <h4>Full Ad Consent Control</h4>
+          <p>Manage personalized or non-personalized ad preferences anytime via in-app privacy settings.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Policy Content -->
+    <main class="doc-body">
+
+      <section>
+        <h2><span class="sec-num">01</span> Introduction</h2>
+        <p>Welcome to <strong>Collage Studio</strong> ("we," "our," or "us"). We respect your privacy and are committed to protecting the personal information and media content of our users ("you" or "user").</p>
+        <p>This Privacy Policy explains how <strong>Collage Studio</strong> (the "Application") collects, uses, processes, stores, and protects your information when you download, install, access, or use our mobile application distributed via the Google Play Store.</p>
+        <p>By downloading, installing, or using <strong>Collage Studio</strong>, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree with the terms of this Privacy Policy, please do not access or use the Application.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">02</span> Application &amp; Service Description</h2>
+        <p><strong>Collage Studio</strong> is a mobile photo editing, collage creation, and digital creative utility application developed for Android devices. Core features include:</p>
+        <ul>
+          <li><strong>Grid Collage Creation:</strong> Combining multiple photos into custom grid templates.</li>
+          <li><strong>Freestyle Canvas Creation:</strong> Freeform placement, rotation, scaling, and doodle drawing.</li>
+          <li><strong>Single Photo Editing:</strong> Adjustments for brightness, contrast, saturation, filters, blur, and watermarks.</li>
+          <li><strong>AI Background Removal &amp; Masking:</strong> On-device background segmentation.</li>
+          <li><strong>Local Creation Management:</strong> "My Creations" gallery for managing saved artwork.</li>
+          <li><strong>Per-App Multi-Language Preferences:</strong> Customizable interface language settings.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">03</span> Scope of This Privacy Policy</h2>
+        <p>This Privacy Policy applies solely to information collected, processed, or transmitted through the <strong>Collage Studio</strong> mobile application and its integrated third-party services. It does not apply to third-party websites, applications, or services that you may access through links or external redirects provided within or outside the Application.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">04</span> Information We Collect</h2>
+        <p>We categorize the information processed by or through <strong>Collage Studio</strong> into two distinct operational types:</p>
+        <ol>
+          <li><strong>Media &amp; Local Content:</strong> Processed 100% on-device.</li>
+          <li><strong>Diagnostic, Operational &amp; Advertising Data:</strong> Collected automatically via third-party service providers.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">05</span> Information You Provide</h2>
+        <h3>A. Photos, Images &amp; Media Files</h3>
+        <ul>
+          <li><strong>Selection &amp; Editing:</strong> When you create a collage, edit a photo, apply filters, or remove image backgrounds, you select photos from your device's photo gallery or share sheet.</li>
+          <li><strong>Local On-Device Processing:</strong> All image editing, collage rendering, filter application, background masking, and exporting are performed <strong>100% locally on your Android device's hardware</strong>.</li>
+          <li><strong>No Uploads:</strong> Your original photos, edited artwork, and exported creations are <strong>NEVER uploaded, transmitted, stored, or processed on any external cloud server or remote backend</strong>.</li>
+        </ul>
+
+        <h3>B. User Preferences &amp; Inputs</h3>
+        <p>Custom watermark signatures, export quality choices, language selections, and theme preferences are saved locally on your device using Android <code>SharedPreferences</code>.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">06</span> Information Collected Automatically</h2>
+        <p>When you access and use the Application, certain technical and diagnostic data is collected automatically by our integrated third-party infrastructure (Google Firebase and Google Mobile Ads):</p>
+
+        <h3>A. Device &amp; Diagnostic Specifications</h3>
+        <p>Through <strong>Firebase Cloud Firestore</strong>, the Application records basic technical metadata to ensure app compatibility, optimize performance, and manage push notification delivery:</p>
+        <ul>
+          <li><strong>Hardware Specs:</strong> Device manufacturer, brand, model name, and hardware device code.</li>
+          <li><strong>System Information:</strong> Android OS version, SDK API level, system locale, and system timezone.</li>
+          <li><strong>Application Metrics:</strong> App version name, app build version code, and last active timestamp.</li>
+          <li><strong>Push Notification Token:</strong> Firebase Cloud Messaging (FCM) registration token.</li>
+        </ul>
+
+        <h3>B. Usage &amp; Analytics Events</h3>
+        <p>Through <strong>Firebase Analytics</strong>, anonymous usage statistics are logged to help us understand feature popularity and app stability:</p>
+        <ul>
+          <li>Screen view events (e.g., viewing the Home screen, Editor, or Settings).</li>
+          <li>Feature triggers (e.g., exporting a collage, choosing a layout, or applying a filter).</li>
+          <li>Anonymous performance metrics (app launch duration, screen rendering times).</li>
+        </ul>
+
+        <h3>C. Crash &amp; Error Diagnostics</h3>
+        <p>Through <strong>Firebase Crashlytics</strong>, technical diagnostic information is recorded automatically when software crashes or non-fatal errors occur, including stack traces, memory state at time of crash, device model, and OS version.</p>
+
+        <h3>D. Device &amp; Advertising Identifiers</h3>
+        <p>Through <strong>Google Mobile Ads (AdMob)</strong>:</p>
+        <ul>
+          <li>Advertising ID (Google Advertising ID / GAID).</li>
+          <li>IP Address (used for coarse geographic location and fraud prevention).</li>
+          <li>Ad interaction metrics (ad views, clicks, and impressions).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">07</span> Photos, Media &amp; Device Permissions</h2>
+        <p>To deliver core photo editing features, <strong>Collage Studio</strong> requests access to specific device capabilities and system permissions:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>System Permission</th>
+                <th>Purpose</th>
+                <th>Runtime Prompt</th>
+                <th>Data Transmitted</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Delivers optional push notifications for app updates and feature highlights</td>
+                <td>Yes (Android 13+)</td>
+                <td>None (FCM token stored in Firestore)</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Fetches Remote Config settings, loads ads, and sends diagnostic analytics</td>
+                <td>No (Normal permission)</td>
+                <td>Encrypted technical diagnostics only</td>
+              </tr>
+              <tr>
+                <td><code>ACCESS_NETWORK_STATE</code></td>
+                <td>Checks network availability before attempting ad requests or remote fetches</td>
+                <td>No (Normal permission)</td>
+                <td>None</td>
+              </tr>
+              <tr>
+                <td><strong>Photo Picker Access</strong></td>
+                <td>Allows user to select images from device storage for collage creation</td>
+                <td>System contract</td>
+                <td><strong>None (100% local access)</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <strong>Storage Notice:</strong> On modern Android versions (Android 10+ / API 29+), exports are saved directly to the public <code>Pictures/CollageStudio</code> directory via <code>ContentResolver</code> / <code>MediaStore</code> without requiring broad read/write storage permissions.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">08</span> How We Use Your Information</h2>
+        <p>We use the technical, diagnostic, and operational data collected for the following legitimate purposes:</p>
+        <ol>
+          <li><strong>Delivering Core App Functionality:</strong> Processing photo selections locally into collages and edited images.</li>
+          <li><strong>App Maintenance &amp; Force Updates:</strong> Using Firebase Remote Config to ensure users are prompted when critical security or compatibility updates are available.</li>
+          <li><strong>App Stability &amp; Performance:</strong> Analyzing Firebase Crashlytics reports to fix crashes and performance bottlenecks.</li>
+          <li><strong>Monetization &amp; Ad Serving:</strong> Displaying banner and interstitial advertisements via Google AdMob to keep core editing tools free for users.</li>
+          <li><strong>Privacy Compliance:</strong> Managing consent preferences for users in applicable jurisdictions using Google User Messaging Platform (UMP).</li>
+          <li><strong>Communication:</strong> Sending periodic feature updates or announcements via Firebase Cloud Messaging push notifications.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">09</span> Advertising &amp; Google AdMob</h2>
+        <p><strong>Collage Studio</strong> uses <strong>Google Mobile Ads (AdMob)</strong> to serve advertisements within the Application.</p>
+
+        <h3>A. Ad Formats Implemented</h3>
+        <ul>
+          <li><strong>Banner Ads:</strong> Compact adaptive banners displayed at the bottom of select screens (Home, My Creations, Settings, Export).</li>
+          <li><strong>Interstitial Ads:</strong> Full-screen ads displayed occasionally after exporting artwork, regulated by cooldown timers and export count frequency limits.</li>
+        </ul>
+
+        <h3>B. Advertising Partners &amp; Data Collection</h3>
+        <p>Google Mobile Ads and its third-party advertising partners may collect and process information such as your device's Advertising ID, IP address, sensor data, and ad interaction metrics to serve, measure, and audit advertisements.</p>
+        <p>For detailed information on how Google uses data when you use our Application, please review Google’s Privacy &amp; Terms Policy at: <span class="url-text">https://policies.google.com/technologies/partner-sites</span></p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">10</span> Personalized vs. Non-Personalized Advertising (UMP Consent)</h2>
+        <p>We implement the <strong>Google User Messaging Platform (UMP) SDK</strong> to comply with the European Union General Data Protection Regulation (GDPR), the UK GDPR, and relevant US Privacy Acts (e.g., CCPA/CPRA).</p>
+        <ul>
+          <li><strong>Consent Request:</strong> Upon initial launch in applicable regions, you are presented with a consent dialogue allowing you to choose between <strong>Personalized Ads</strong>, <strong>Non-Personalized Ads</strong>, or managing specific vendor options.</li>
+          <li><strong>Personalized Ads:</strong> Uses device identifiers and usage history to show ads tailored to your interests.</li>
+          <li><strong>Non-Personalized Ads:</strong> Uses contextual information (such as general app content or coarse location) rather than behavioral profiling.</li>
+          <li><strong>Managing Your Choices:</strong> You can update or revoke your privacy consent choices at any time from the <strong>Settings</strong> screen within the Application.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">11</span> Third-Party Services &amp; SDKs</h2>
+        <p>The Application integrates the following third-party Service Providers:</p>
+        <ol>
+          <li><strong>Google Mobile Ads (AdMob)</strong> — Advertising Network (Privacy Policy: <span class="url-text">https://policies.google.com/privacy</span>)</li>
+          <li><strong>Google User Messaging Platform (UMP)</strong> — Consent Management (Privacy Policy: <span class="url-text">https://policies.google.com/privacy</span>)</li>
+          <li><strong>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging, Firestore, App Check, Perf)</strong> — Backend &amp; Diagnostics (Firebase Privacy Terms: <span class="url-text">https://firebase.google.com/support/privacy</span>)</li>
+          <li><strong>Coil 3</strong> — On-Device Image Loader (License: <span class="url-text">https://github.com/coil-kt/coil/blob/main/LICENSE.txt</span>)</li>
+          <li><strong>Compottie</strong> — On-Device Animation Renderer (License: <span class="url-text">https://github.com/AlexZhirkevich/compottie</span>)</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">12</span> Backend Services &amp; Cloud Data Processing</h2>
+        <p><strong>Collage Studio</strong> does not operate a proprietary web server or custom user account database.</p>
+        <p>We utilize <strong>Google Firebase Cloud Firestore</strong> (<code>collage-studio-afc33</code>) as an automated device registration backend. When the app launches, anonymous hardware specifications (device model, Android OS level, FCM token, locale) are stored in the <code>users_devices</code> document collection. No user photos, personal identity records, passwords, or contact lists are ever stored in Firestore.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">13</span> Data Storage &amp; Security</h2>
+        <h3>A. Local Storage Security</h3>
+        <p>Your original photos, edited projects, draft layouts, and exported files are stored exclusively on your device's local file storage or scoped app sandbox directory.</p>
+
+        <h3>B. Network Transmission Security</h3>
+        <p>All network communication between the Application and third-party services (Firebase, AdMob) is encrypted in transit using <strong>Industry-Standard Transport Layer Security (TLS/HTTPS)</strong> protocols.</p>
+
+        <h3>C. App Integrity</h3>
+        <p>The Application integrates <strong>Firebase App Check</strong> backed by the <strong>Google Play Integrity API</strong> to protect against unauthorized reverse engineering, binary tampering, and API abuse.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">14</span> Data Retention</h2>
+        <ul>
+          <li><strong>Photos &amp; Media Content:</strong> Retained on your device for as long as you choose to keep them. Deleting a photo from "My Creations" or uninstalling the app permanently removes locally stored application cached files.</li>
+          <li><strong>Device Diagnostic Data:</strong> Anonymous device metadata in Cloud Firestore is retained for application operational analysis and push notification distribution.</li>
+          <li><strong>Crash Reports:</strong> Retained by Firebase Crashlytics for up to 90 days in accordance with standard Firebase retention policies.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">15</span> User Rights &amp; Data Control</h2>
+        <p>Depending on your country or state of residence (including EU/EEA, UK, California, and other jurisdictions), you may possess specific privacy rights:</p>
+        <ul>
+          <li><strong>Right to Access &amp; Control Local Data:</strong> You have complete control over all photo media created or edited within the Application.</li>
+          <li><strong>Right to Opt-Out of Personalized Ads:</strong> You can reset your Advertising ID or opt out of interest-based ads via your Android System Settings (<em>Settings &rarr; Google &rarr; Ads &rarr; Reset/Delete Advertising ID</em>) or through the in-app Privacy Consent dialogue.</li>
+          <li><strong>Right to Request Data Deletion:</strong> Because we do not mandate user account creation, we do not link your data to a personal user account. To request deletion of device diagnostic records associated with your FCM token or device identifier, contact us at the support email provided below.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">16</span> Children's Privacy</h2>
+        <p><strong>Collage Studio</strong> is not directed toward children under the age of 13 (or under 16 in the European Union). We do not knowingly collect personal identifiable information from children.</p>
+        <p>If you are a parent or legal guardian and believe that your child has provided us with personal information, please contact us immediately so that we can take appropriate steps to remove such records from our database.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">17</span> International Data Transfers</h2>
+        <p>Technical diagnostic information collected automatically by Firebase and AdMob may be transferred to, stored, and processed on servers located in the United States and other countries where Google operates data infrastructure. These transfers are safeguarded under Google's standard contractual clauses and data processing terms.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">18</span> Google Play Data Safety Disclosure Summary</h2>
+        <p>For complete transparency regarding the <strong>Data Safety</strong> section on our Google Play Store listing:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Safety Category</th>
+                <th>Collected?</th>
+                <th>Shared?</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Photos and Videos</strong></td>
+                <td><span class="badge badge-no">NO</span></td>
+                <td><span class="badge badge-no">NO</span></td>
+                <td>Processed 100% locally on-device</td>
+              </tr>
+              <tr>
+                <td><strong>Device or Other IDs</strong></td>
+                <td><span class="badge badge-yes">YES</span></td>
+                <td><span class="badge badge-yes">YES</span></td>
+                <td>App Functionality, Analytics, Advertising, Push Notifications</td>
+              </tr>
+              <tr>
+                <td><strong>App Info and Performance</strong></td>
+                <td><span class="badge badge-yes">YES</span></td>
+                <td><span class="badge badge-yes">YES</span></td>
+                <td>Analytics, Crash Diagnostics, App Performance</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">19</span> Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time to reflect changes in legal requirements, technical functionality, or operational practices. We will notify you of any material changes by updating the "Last Updated" date at the top of this Privacy Policy and, where appropriate, displaying an in-app notice.</p>
+        <p>You are advised to review this Privacy Policy periodically for any changes.</p>
+      </section>
+
+      <section>
+        <h2><span class="sec-num">20</span> Contact Us</h2>
+        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please contact us at:</p>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Developer / Trader Identity</div>
+            <div class="contact-value">[Legal Entity / Developer Name]</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Email Support</div>
+            <div class="contact-value">[Contact Email Address]</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Physical Address</div>
+            <div class="contact-value">[Physical Business Address]</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Website</div>
+            <div class="contact-value">[Website URL]</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      &copy; 2024 Collage Studio. All rights reserved.
+    </footer>
+
+  </div>
+
+</body>
+</html>
