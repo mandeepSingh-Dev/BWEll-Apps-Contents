@@ -17,6 +17,10 @@
       --text-muted: #64748b;
       --accent: #4f46e5;
       --accent-soft: rgba(79, 70, 229, 0.1);
+      --badge-green-bg: #dcfce7;
+      --badge-green-text: #166534;
+      --badge-amber-bg: #fef3c7;
+      --badge-amber-text: #92400e;
       --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.06);
       --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.06);
       --radius-lg: 16px;
@@ -36,6 +40,10 @@
         --text-muted: #94a3b8;
         --accent: #818cf8;
         --accent-soft: rgba(129, 140, 248, 0.15);
+        --badge-green-bg: rgba(22, 101, 52, 0.35);
+        --badge-green-text: #86efac;
+        --badge-amber-bg: rgba(146, 64, 14, 0.35);
+        --badge-amber-text: #fcd34d;
       }
     }
 
@@ -122,14 +130,27 @@
       margin-bottom: 22px;
     }
 
-    /* Key Highlights Grid */
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .meta-item strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Privacy Highlights Grid */
     .highlights {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 12px;
-      margin-top: 20px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border-color);
+      margin-top: 24px;
     }
 
     .highlight-box {
@@ -229,28 +250,90 @@
       color: var(--text-primary);
     }
 
-    /* Legal Caps Box */
-    .legal-caps {
+    .url-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      color: var(--text-primary);
+      word-break: break-all;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84em;
       background: var(--bg-subtle);
+      color: var(--text-primary);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border-color);
+    }
+
+    /* Callouts */
+    .callout {
+      background: var(--bg-callout);
+      border: 1px solid var(--border-callout);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      margin: 16px 0 0;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .callout strong {
+      color: var(--accent);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
       border: 1px solid var(--border-color);
       border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin: 12px 0;
-      font-size: 0.88rem;
-      line-height: 1.65;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 600;
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--border-color);
       color: var(--text-secondary);
+      vertical-align: top;
     }
 
-    .legal-caps p {
-      margin-bottom: 10px;
+    tr:last-child td {
+      border-bottom: none;
     }
 
-    .legal-caps ul {
-      margin: 8px 0 10px 20px;
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
     }
 
-    .legal-caps p:last-child {
-      margin-bottom: 0;
+    .badge-no {
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+    }
+
+    .badge-yes {
+      background: var(--badge-amber-bg);
+      color: var(--badge-amber-text);
     }
 
     /* Contact Grid */
@@ -301,75 +384,82 @@
         padding: 24px 18px;
       }
     }
-  </style>
+
+    .legal-caps {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin: 12px 0;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    .legal-caps p {
+      margin-bottom: 10px;
+    }
+
+    .legal-caps ul {
+      margin: 8px 0 10px 20px;
+    }
+
+    .legal-caps p:last-child {
+      margin-bottom: 0;
+    }
+
+    a { color: var(--accent); }
+    </style>
 </head>
 <body>
 
   <div class="container">
 
-    <!-- Hero Banner -->
     <div class="hero-card">
-      <div class="app-badge">
-        <span class="brand-icon">CS</span>
-        <span class="brand-name">Collage Studio</span>
-      </div>
-
+      <div class="app-badge"><span class="brand-icon">CS</span><span class="brand-name">Collage Studio</span></div>
       <h1>Terms &amp; Conditions for Collage Studio</h1>
-      <p class="hero-subtitle">
-        Please read these Terms &amp; Conditions carefully before downloading, installing, or using the Collage Studio mobile application.
-      </p>
-
-      <!-- Quick Summary Cards -->
+      <p class="hero-subtitle">Please read these Terms &amp; Conditions before using the Collage Studio mobile application.</p>
+      <div class="meta-strip">
+        <span class="meta-item"><strong>Effective Date:</strong> December 20, 2026</span>
+        <span class="meta-item"><strong>Last Updated:</strong> December 20, 2026</span>
+      </div>
       <div class="highlights">
-        <div class="highlight-box">
-          <h4>You Own Your Creations</h4>
-          <p>You keep 100% copyright and ownership over all photos, collages, and designs you create.</p>
-        </div>
-        <div class="highlight-box">
-          <h4>Personal Creative License</h4>
-          <p>Free personal license to edit photos and export collages on your Android device.</p>
-        </div>
-        <div class="highlight-box">
-          <h4>On-Device AI Tools</h4>
-          <p>Background removal and filters run locally on your hardware without cloud uploads.</p>
-        </div>
-        <div class="highlight-box">
-          <h4>Ad-Supported Free App</h4>
-          <p>Supported by Google AdMob banners and capped interstitials to keep tools free.</p>
-        </div>
+        <div class="highlight-box"><h4>You Own Your Creations</h4><p>You keep ownership of the photos, collages and designs you create.</p></div>
+        <div class="highlight-box"><h4>Check AI Results</h4><p>AI can make mistakes. Review every image before you share it.</p></div>
+        <div class="highlight-box"><h4>Use AI Responsibly</h4><p>Do not use the tools to deceive, harass or harm anyone.</p></div>
+        <div class="highlight-box"><h4>Ad-Supported Free App</h4><p>Banner and occasional full-screen ads keep the app free.</p></div>
       </div>
     </div>
 
-    <!-- Terms Content -->
     <main class="doc-body">
 
       <section>
         <h2><span class="sec-num">01</span> Introduction &amp; Acceptance of Terms</h2>
         <p>These Terms &amp; Conditions ("Terms," "Agreement") govern your access to and use of the <strong>Collage Studio</strong> mobile application (the "Application," "App"), developed and operated by <strong>Bramwell Tech</strong> ("we," "us," or "our").</p>
-        <p>By downloading, installing, accessing, or using <strong>Collage Studio</strong>, you agree to be bound by these Terms and our Privacy Policy. If you do not agree to all of these Terms, you must not install or use the Application.</p>
+        <p>By downloading, installing, accessing, or using <strong>Collage Studio</strong>, you agree to be bound by these Terms and our <a href="collage_studio_privacy_policy.html">Privacy Policy</a>. If you do not agree to all of these Terms, you must not install or use the Application.</p>
       </section>
 
       <section>
         <h2><span class="sec-num">02</span> Eligibility</h2>
-        <p>You must be at least 13 years of age (or the minimum legal age required in your jurisdiction to consent to application usage without parental approval) to access and use <strong>Collage Studio</strong>. By using the Application, you represent and warrant that you meet these eligibility requirements.</p>
+        <p>You must be at least 13 years old, or older if the law where you live requires it, to use <strong>Collage Studio</strong>. If you are under 18, or under the age of majority where you live, you may use the Application only with the permission of a parent or guardian who agrees to these Terms.</p>
       </section>
 
       <section>
         <h2><span class="sec-num">03</span> License to Use the Application</h2>
-        <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable, personal license to download, install, and use one copy of the Application on a mobile device that you own or control, strictly for your personal, non-commercial creative purposes.</p>
+        <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable, personal license to download, install, and use the Application on mobile devices that you own or control, strictly for your personal, non-commercial creative purposes.</p>
+        <p>Some parts of the Application are open-source or third-party components with their own licenses. Those licenses apply to those parts and take priority over this section. You can read them in <strong>Settings</strong>, on the open-source licences screen.</p>
       </section>
 
       <section>
-        <h2><span class="sec-num">04</span> Application Features &amp; Operational Scope</h2>
-        <p><strong>Collage Studio</strong> provides digital media editing tools including:</p>
+        <h2><span class="sec-num">04</span> Application Features</h2>
+        <p><strong>Collage Studio</strong> provides photo editing tools, including:</p>
         <ul>
-          <li>Photo Collage Grid Generation.</li>
-          <li>Freestyle Free-form Canvas Composition.</li>
-          <li>Single Photo Color Fine-tuning, Filters, and Watermarking.</li>
-          <li>On-Device AI Background Removal and Masking.</li>
-          <li>Creation Gallery Management ("My Creations").</li>
+          <li>Grid collages, freestyle canvas and designed templates.</li>
+          <li>Adjustments, filters, blur, text, stickers, drawing and watermarks.</li>
+          <li>On-device AI tools: background removal, cut-outs, subject background blur, auto-fit faces, finding faces and text to hide, Enhance, Recolour, Retouch, Remove and Art Styles.</li>
+          <li>"My Creations", a gallery of your saved artwork.</li>
         </ul>
-        <p>All photo editing, collage creation, filter application, and background masking tasks are processed <strong>locally on your device</strong>.</p>
+        <p>Photo editing and AI processing take place <strong>on your device</strong>. Some features, such as ads and the first download of certain AI models, need an internet connection. Available features can differ between devices and versions.</p>
       </section>
 
       <section>
@@ -387,10 +477,12 @@
         <p>You explicitly agree that you will <strong>NOT</strong>:</p>
         <ol>
           <li>Use the Application to edit, generate, export, or distribute content that is illegal, defamatory, obscene, pornographic, hateful, abusive, threatening, or infringing upon any third party's intellectual property rights or privacy rights.</li>
-          <li>Reverse engineer, decompile, disassemble, attempt to derive the source code of, or modify any part of the Application binary or underlying assets.</li>
+          <li>Reverse engineer, decompile, disassemble, attempt to derive the source code of, or modify any part of the Application binary, AI models or underlying assets, except where the law or an open-source license allows it.</li>
           <li>Use automated scripts, bots, spiders, or scrapers to access or extract data from the Application.</li>
           <li>Attempt to bypass, disable, or tamper with security or application integrity features, including Firebase App Check, Google Play Integrity checks, or ad-serving systems.</li>
           <li>Use the Application for unauthorized commercial resale or mass automated image generation.</li>
+          <li>Break the rules for AI Features in Section 8.</li>
+          <li>Copy or extract templates, stickers, fonts or other artwork from the Application to sell or share them as separate files. You may use them in the creations you export.</li>
           <li>Interfere with or disrupt the network connectivity or cloud infrastructure supporting Application features (e.g., Firebase Remote Config or FCM).</li>
         </ol>
       </section>
@@ -399,44 +491,68 @@
         <h2><span class="sec-num">07</span> User-Generated Content &amp; Ownership</h2>
         <h3>A. Ownership of Original Content</h3>
         <p>You retain full ownership of all original photographs, images, text, and media content that you import, edit, or create using <strong>Collage Studio</strong> ("User Content"). We do not claim any copyright or ownership rights over your User Content.</p>
-
         <h3>B. Responsibility for User Content</h3>
         <p>You are solely responsible for all User Content imported or created within the Application. You represent and warrant that you possess all necessary rights, licenses, consents, and permissions to use and edit all media imported into the Application.</p>
-
-        <h3>C. Local Processing Guarantee</h3>
-        <p>Your User Content remains strictly on your mobile device hardware. We do not copy, upload, monitor, or store your User Content on external servers.</p>
+        <h3>C. On-Device Processing</h3>
+        <p>The Application processes your User Content on your device. We do not upload, monitor, or store it on our servers. If you share or back up your images through other apps or services, their terms apply.</p>
+        <h3>D. Photos of Other People</h3>
+        <p>If other people appear in your photos, you are responsible for having any permission the law requires before you edit, publish or share those photos.</p>
+        <h3>E. Keep Your Own Copies</h3>
+        <p>The Application is not a backup service. Please keep copies of your original photos. We cannot recover images or projects that are deleted or lost.</p>
       </section>
 
       <section>
-        <h2><span class="sec-num">08</span> AI-Powered Features &amp; Limitations</h2>
-        <p>The Application includes automated background removal, segmentation masking, and digital color adjustment tools ("AI Features"):</p>
+        <h2><span class="sec-num">08</span> AI Features</h2>
+        <p>"AI Features" means the Application's automated tools, including those listed in Section 4.</p>
+        <h3>A. How They Work</h3>
         <ul>
-          <li><strong>On-Device Execution:</strong> AI background removal is executed entirely on your device using computer vision algorithms.</li>
-          <li><strong>No Guarantee of Perfection:</strong> AI Features are provided "as-is." Automated background cutouts or edge detections may occasionally contain imperfections depending on image lighting, contrast, or complexity.</li>
-          <li><strong>User Verification:</strong> You are advised to inspect AI-processed output before exporting or publishing.</li>
+          <li><strong>On-Device Processing</strong>: AI Features process your photos on your device. Your photos are not sent to an online AI service and are not used to train AI models.</li>
+          <li><strong>Third-Party Technology</strong>: AI Features use Google ML Kit and open-source models. ML Kit sends limited technical and usage data to Google, but not your photos, as described in our Privacy Policy.</li>
+          <li><strong>Availability</strong>: AI Features may be unavailable or slow on some devices, without Google Play services, with little memory or storage, or before a model has been downloaded.</li>
         </ul>
+        <h3>B. Limits of AI Results</h3>
+        <ul>
+          <li><strong>Results can be wrong.</strong> Cut-outs, colours, retouching, removed objects, enlarged details and art styles may be incomplete, inaccurate or unexpected.</li>
+          <li><strong>AI can invent detail.</strong> Enhance and Remove create new pixels by estimation. They do not reveal what was really there. Do not rely on them as evidence, or for identification, medical, legal, insurance or safety purposes.</li>
+          <li><strong>Privacy tools can miss things.</strong> Finding faces and text does not guarantee that every face, number or word is found or hidden. Always check the whole image yourself before you share it.</li>
+          <li><strong>Not a judgement about appearance.</strong> Retouch tools are optional creative effects, not medical or beauty advice.</li>
+          <li><strong>You decide.</strong> Review every result before you save, publish or rely on it.</li>
+        </ul>
+        <h3>C. Ownership of Results</h3>
+        <p>Between you and us, you own the images you create with AI Features, as described in Section 7. We do not promise that a result is unique or that it is protected by copyright, which depends on the law where you live.</p>
+        <h3>D. Responsible Use</h3>
+        <p>You must have the right to edit the photos you use. You must <strong>not</strong> use AI Features to:</p>
+        <ol>
+          <li>Create or alter sexual or intimate images of a person without their consent, or any sexual content involving a minor.</li>
+          <li>Deceive people, impersonate someone, commit fraud, or create false evidence, identity documents or official records.</li>
+          <li>Harass, bully, shame, threaten or discriminate against anyone.</li>
+          <li>Remove or hide watermarks, copyright notices, signatures or credits from content you do not own or have permission to change.</li>
+          <li>Identify, track or monitor people.</li>
+          <li>Spread misleading images about elections, emergencies or public events.</li>
+        </ol>
+        <p>If the law or a platform requires you to say that an image was made or edited with AI, you are responsible for doing so.</p>
+        <h3>E. Reporting a Problem</h3>
+        <p>If an AI Feature produces an offensive or harmful result, please tell us at the email address in Section 20. Describe the tool and what happened. You do not need to send the photo, and please never send illegal content.</p>
       </section>
 
       <section>
         <h2><span class="sec-num">09</span> Advertising &amp; Monetization</h2>
         <p><strong>Collage Studio</strong> is funded and made available free of charge through ad monetization.</p>
-
         <h3>A. Ad Displays</h3>
         <p>The Application integrates <strong>Google Mobile Ads (AdMob)</strong> to display banner and full-screen interstitial advertisements.</p>
-
         <h3>B. Third-Party Advertisers</h3>
         <ul>
           <li>Advertisements displayed in the Application are served by third-party advertising networks. We do not endorse, guarantee, or assume responsibility for any product, service, or website advertised in third-party ad banners.</li>
           <li>Interacting with an advertisement may redirect you to external third-party websites or Google Play Store listings. Any interactions with third-party advertisers are governed solely by their respective terms and privacy policies.</li>
         </ul>
-
         <h3>C. Frequency Capping &amp; Ad Controls</h3>
         <p>Interstitial ads are subject to automated export count frequency capping and minimum cooldown timers. Attempting to artificially trigger or bypass ad displays is strictly prohibited.</p>
       </section>
 
       <section>
         <h2><span class="sec-num">10</span> Third-Party Services &amp; Dependencies</h2>
-        <p>The Application integrates third-party software libraries and cloud services provided by <strong>Google LLC</strong> (including Google Mobile Ads, User Messaging Platform, Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging, Firebase Cloud Firestore, Firebase App Check, and Firebase Remote Config).</p>
+        <p>The Application integrates third-party software libraries and cloud services provided by <strong>Google LLC</strong> (including Google ML Kit, Google Play services, Google Mobile Ads, User Messaging Platform, Firebase Analytics, Firebase Crashlytics, Firebase Performance Monitoring, Firebase Cloud Messaging, Firebase Cloud Firestore, Firebase App Check, and Firebase Remote Config).</p>
+        <p>The Application also includes open-source software and AI models, such as Real-ESRGAN, MI-GAN, the Magenta style transfer model, a selfie segmentation model, LiteRT and ONNX Runtime. Their authors do not sponsor or endorse the Application. The main notices for the AI components are shown on the open-source licences screen in <strong>Settings</strong>.</p>
         <p>Your use of third-party features is subject to the respective terms and privacy policies of those providers. We are not responsible for the performance or availability of third-party services.</p>
       </section>
 
@@ -448,46 +564,48 @@
 
       <section>
         <h2><span class="sec-num">12</span> Intellectual Property Rights</h2>
-        <p>The Application, including its source code, Kotlin Multiplatform architecture, user interface design, visual assets, graphics, icons, brand name ("Collage Studio"), logo, and proprietary tools, is owned by <strong>Bramwell Tech</strong> and protected by copyright, trademark, and other intellectual property laws.</p>
+        <p>The Application, including its source code, Kotlin Multiplatform architecture, user interface design, visual assets, graphics, icons, brand name ("Collage Studio"), logo, and proprietary tools, but not including third-party and open-source components, public-domain artwork or your User Content, is owned by or licensed to <strong>Bramwell Tech</strong> and protected by copyright, trademark, and other intellectual property laws.</p>
         <p>You are not granted any rights or licenses to our trademarks, service marks, or logos without our prior written authorization.</p>
       </section>
 
       <section>
         <h2><span class="sec-num">13</span> Disclaimer of Warranties</h2>
         <div class="legal-caps">
-          <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APPLICATION IS PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS, WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.</p>
-          <p>WE EXPRESSLY DISCLAIM ALL IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND FREEDOM FROM COMPUTER VIRUSES OR BUGS.</p>
-          <p>WE DO NOT WARRANT THAT:</p>
-          <ol>
-            <li>THE APPLICATION WILL MEET YOUR SPECIFIC CREATIVE OR TECHNICAL REQUIREMENTS.</li>
-            <li>APPLICATION OPERATION WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE.</li>
-            <li>THE RESULTS OBTAINED FROM USING IMAGE EDITING TOOLS OR AI BACKGROUND REMOVAL WILL BE 100% ACCURATE OR PERFECT.</li>
-            <li>ANY ERRORS OR DEFECTS IN THE APPLICATION WILL BE CORRECTED IMMEDIATELY.</li>
-          </ol>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APPLICATION IS PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS, WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.</p>
+        <p>WE EXPRESSLY DISCLAIM ALL IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND FREEDOM FROM COMPUTER VIRUSES OR BUGS.</p>
+        <p>WE DO NOT WARRANT THAT:</p>
+        <ol>
+          <li>THE APPLICATION WILL MEET YOUR SPECIFIC CREATIVE OR TECHNICAL REQUIREMENTS.</li>
+          <li>APPLICATION OPERATION WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE.</li>
+          <li>THE RESULTS OBTAINED FROM USING IMAGE EDITING TOOLS OR AI FEATURES WILL BE 100% ACCURATE OR PERFECT.</li>
+          <li>PRIVACY TOOLS WILL FIND OR HIDE EVERY FACE OR PIECE OF TEXT.</li>
+          <li>ANY ERRORS OR DEFECTS IN THE APPLICATION WILL BE CORRECTED IMMEDIATELY.</li>
+        </ol>
         </div>
       </section>
 
       <section>
         <h2><span class="sec-num">14</span> Limitation of Liability</h2>
         <div class="legal-caps">
-          <p>TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL <strong>Bramwell Tech</strong>, ITS DIRECTORS, EMPLOYEES, PARTNERS, AGENTS, OR SUPPLIERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION:</p>
-          <ul>
-            <li>LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES;</li>
-            <li>DAMAGE TO YOUR MOBILE DEVICE OR STORAGE MEDIA;</li>
-            <li>ANY CONTENT CREATED OR EXPORTED USING THE APPLICATION;</li>
-            <li>ANY INTERRUPTION, SUSPENSION, OR TERMINATION OF APPLICATION FEATURES;</li>
-            <li>ANY ADVERTISEMENTS OR THIRD-PARTY PRODUCTS ACCESSED VIA THE APPLICATION.</li>
-          </ul>
-          <p>OUR AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THESE TERMS OR THE USE OF THE APPLICATION SHALL NOT EXCEED THE AMOUNT PAID BY YOU TO US (IF ANY) FOR ACCESSING THE APPLICATION OR $50.00 USD, WHICHEVER IS LESS.</p>
+        <p>TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL <strong>Bramwell Tech</strong>, ITS DIRECTORS, EMPLOYEES, PARTNERS, AGENTS, OR SUPPLIERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION:</p>
+        <ul>
+          <li>LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES;</li>
+          <li>DAMAGE TO YOUR MOBILE DEVICE OR STORAGE MEDIA;</li>
+          <li>ANY CONTENT CREATED OR EXPORTED USING THE APPLICATION, INCLUDING AI RESULTS;</li>
+          <li>ANY INTERRUPTION, SUSPENSION, OR TERMINATION OF APPLICATION FEATURES;</li>
+          <li>ANY ADVERTISEMENTS OR THIRD-PARTY PRODUCTS ACCESSED VIA THE APPLICATION.</li>
+        </ul>
+        <p>OUR AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THESE TERMS OR THE USE OF THE APPLICATION SHALL NOT EXCEED THE AMOUNT PAID BY YOU TO US (IF ANY) FOR ACCESSING THE APPLICATION OR $50.00 USD, WHICHEVER IS LESS.</p>
+        <p>NOTHING IN THESE TERMS LIMITS OR EXCLUDES LIABILITY THAT CANNOT BE LIMITED OR EXCLUDED BY LAW, SUCH AS LIABILITY FOR FRAUD OR, WHERE THE LAW SAYS SO, FOR DEATH OR PERSONAL INJURY CAUSED BY NEGLIGENCE.</p>
         </div>
       </section>
 
       <section>
         <h2><span class="sec-num">15</span> Indemnification</h2>
-        <p>You agree to defend, indemnify, and hold harmless <strong>Bramwell Tech</strong> from and against any claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys' fees) arising out of or in any way connected with:</p>
+        <p>To the extent permitted by applicable law, you agree to defend, indemnify, and hold harmless <strong>Bramwell Tech</strong> from and against any claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys' fees) arising out of or in any way connected with:</p>
         <ol>
           <li>Your breach or violation of these Terms.</li>
-          <li>Your User Content imported, edited, or distributed using the Application.</li>
+          <li>Your User Content imported, edited, or distributed using the Application, including AI results.</li>
           <li>Your violation of any third-party intellectual property or privacy right.</li>
         </ol>
       </section>
@@ -496,9 +614,9 @@
         <h2><span class="sec-num">16</span> Google Play &amp; Trader Disclosures</h2>
         <p>This Application is distributed through the <strong>Google Play Store</strong>. As required under Google Play Console policies and relevant regional consumer laws (including European Union consumer rights directives):</p>
         <ul>
-          <li><strong>Trader Status Disclosure:</strong> The Application developer holds active Trader status on Google Play.</li>
-          <li><strong>Developer Identification:</strong> Legal disclosures, physical business address, and contact details are available under Section 20 below and on our official Google Play Store listing.</li>
-          <li><strong>Consumer Statutory Rights:</strong> Nothing in these Terms excludes, restricts, or modifies any statutory consumer rights that cannot be contractually excluded under applicable law.</li>
+          <li><strong>Trader Status Disclosure</strong>: The Application developer holds active Trader status on Google Play.</li>
+          <li><strong>Developer Identification</strong>: Legal disclosures, physical business address, and contact details are available under Section 20 below and on our official Google Play Store listing.</li>
+          <li><strong>Consumer Statutory Rights</strong>: Nothing in these Terms excludes, restricts, or modifies any statutory consumer rights that cannot be contractually excluded under applicable law.</li>
         </ul>
       </section>
 
@@ -506,11 +624,12 @@
         <h2><span class="sec-num">17</span> Governing Law &amp; Jurisdiction</h2>
         <p>These Terms shall be governed by and construed in accordance with the laws of <strong>India</strong>, without regard to its conflict of law principles.</p>
         <p>Any legal suit, action, or proceeding arising out of or related to these Terms or the Application shall be instituted exclusively in the competent courts located in <strong>New Delhi, India</strong>.</p>
+        <p>If you are a consumer, this section does not take away any protection, or any right to bring a claim in your local courts, that the law of your country gives you.</p>
       </section>
 
       <section>
         <h2><span class="sec-num">18</span> Changes to These Terms</h2>
-        <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. Your continued use of the Application following the posting of any changes constitutes acceptance of those revisions.</p>
+        <p>We may update these Terms when the Application, our practices or the law changes. We will change the "Last Updated" date, and we will give a clearer notice, such as a message in the Application, if a change is significant. If you keep using the Application after updated Terms take effect, you accept them. If you do not agree, please stop using the Application.</p>
       </section>
 
       <section>
@@ -521,38 +640,17 @@
       <section>
         <h2><span class="sec-num">20</span> Contact Information</h2>
         <p>If you have any questions, feedback, or legal inquiries concerning these Terms &amp; Conditions, please contact us at:</p>
-
         <div class="contact-grid">
-          <div class="contact-item">
-            <div class="contact-label">Developer / Trader Name</div>
-            <div class="contact-value">Bramwell Tech</div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-label">Official Support Email</div>
-            <div class="contact-value">mandeepsinghsaggu2@gmail.com</div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-label">Physical Address</div>
-            <div class="contact-value">
-              Mandeep Singh<br />
-              House No. 100, Block-H, Street No. 4<br />
-              Saurabh Vihar, Jaitpur, Badarpur<br />
-              South Delhi, New Delhi - 110044<br />
-              India (IN)
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-label">Website URL</div>
-            <div class="contact-value">https://portfolio-new-roan-theta.vercel.app</div>
-          </div>
+          <div class="contact-item"><div class="contact-label">Developer / Trader Name</div><div class="contact-value">Bramwell Tech</div></div>
+          <div class="contact-item"><div class="contact-label">Official Support Email</div><div class="contact-value"><a href="mailto:mandeepsinghsaggu2@gmail.com">mandeepsinghsaggu2@gmail.com</a></div></div>
+          <div class="contact-item"><div class="contact-label">Physical Address</div><div class="contact-value">Mandeep Singh<br />House No. 100, Block-H, Street No. 4<br />Saurabh Vihar, Jaitpur, Badarpur<br />South Delhi, New Delhi - 110044, India (IN)</div></div>
+          <div class="contact-item"><div class="contact-label">Website URL</div><div class="contact-value"><a href="https://portfolio-new-roan-theta.vercel.app">https://portfolio-new-roan-theta.vercel.app</a></div></div>
         </div>
       </section>
 
     </main>
 
-    <footer class="footer">
-      &copy; 2026 Bramwell Tech. All rights reserved.
-    </footer>
+    <footer class="footer">&copy; 2026 Bramwell Tech. All rights reserved.</footer>
 
   </div>
 
