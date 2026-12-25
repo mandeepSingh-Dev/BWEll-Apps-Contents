@@ -398,8 +398,8 @@
       <h1>Privacy Policy for Collage Studio</h1>
       <p class="hero-subtitle">How the Collage Studio Android app handles your photos, its AI tools and technical data.</p>
       <div class="meta-strip">
-        <span class="meta-item"><strong>Effective Date:</strong> December 20, 2026</span>
-        <span class="meta-item"><strong>Last Updated:</strong> December 20, 2026</span>
+        <span class="meta-item"><strong>Effective Date:</strong> December 22, 2026</span>
+        <span class="meta-item"><strong>Last Updated:</strong> December 22, 2026</span>
       </div>
       <div class="highlights">
         <div class="highlight-box"><h4>Photos Stay on Your Device</h4><p>We do not upload your photos or creations.</p></div>
@@ -430,6 +430,7 @@
         <ul>
           <li>Grid collages, a freestyle canvas and designed templates.</li>
           <li>Photo editing: adjustments, filters, blur, text, stickers, drawing and watermarks.</li>
+          <li>ID photos, greeting cards, sticker packs for WhatsApp, long screenshots joined from several, and short videos made from your photos. Some of these may not be in your version yet.</li>
           <li>On-device AI tools, described in Section 5.</li>
           <li>"My Creations", a gallery of the artwork you saved.</li>
         </ul>
@@ -443,11 +444,19 @@
       <section>
         <h2><span class="sec-num">04</span> Your Photos and Creations</h2>
         <ul>
-          <li><strong>You choose the photos.</strong> The Application only opens photos that you select or share to it. It also lists the images it saved itself, to show them in "My Creations". It does not ask for permission to browse your whole photo library.</li>
-          <li><strong>Editing happens on your device.</strong> We do not upload your photos, edits or exported images to our servers or to any cloud service.</li>
-          <li><strong>Exports</strong> are saved to the <code>Pictures/CollageStudio</code> folder on your device. Other apps that you have allowed to read your photos, such as a gallery or a photo backup app, may be able to see or back up this folder.</li>
-          <li><strong>Working files</strong>, such as cut-outs, AI results and project files that let you edit a saved creation again, are kept in the Application's private storage on your device. A project file can include text you typed and links to the photos you used.</li>
-          <li><strong>Sharing is your choice.</strong> When you share an image, it goes to the app you pick, and that app's own privacy policy applies.</li>
+          <li><strong>You choose the photos.</strong> The Application only opens photos that you select or share to it. It also lists the images and videos it saved itself, to show them in "My Creations". It does not ask for permission to browse your whole photo library.</li>
+          <li><strong>Editing happens on your device.</strong> We do not upload your photos, edits or exported images, videos or PDFs to our servers or to any cloud service.</li>
+          <li><strong>Exports</strong> are saved on your device: images in the <code>Pictures/CollageStudio</code> folder (or the folder you chose in the Application), videos in <code>Movies/CollageStudio</code>, and PDFs of long screenshots in <code>Documents/CollageStudio</code>. Other apps that you have allowed to read your photos, videos or files, such as a gallery or a backup app, may be able to see or back up these folders.</li>
+          <li><strong>Working files</strong>, such as cut-outs, AI results and project files that let you edit a saved creation again, are kept in the Application's private storage on your device. A project file can include text you typed and copies of the photos you used. These are deleted when you delete the creation in "My Creations". If you leave the Application with unsaved work, it is kept there as a draft with copies of the photos, until you save it, discard it or close the editor.</li>
+          <li><strong>Sharing is your choice.</strong> When you share an image, video or PDF, it goes to the app you pick, and that app's own privacy policy applies.</li>
+        </ul>
+        <h3>Special tools</h3>
+        <ul>
+          <li><strong>ID photos.</strong> The Application finds the position of the face to help you place the head, and can cut the person out to change the background. This happens on your device. It does not identify the person, does not change the face, and does not ask for a name or document number. If you print, the photo goes to the Android print service and printer you choose.</li>
+          <li><strong>Songs in videos.</strong> You can add a song to a video. The Application opens only the audio file you pick, using Android's file picker. It does not list or scan your music. The part of the song you use becomes part of the video saved on your device. The song and its title are not sent to us.</li>
+          <li><strong>Stickers for WhatsApp.</strong> Your sticker packs are kept in the Application's private storage. To add a pack, the Application checks whether WhatsApp or WhatsApp Business is installed, and you confirm in WhatsApp. WhatsApp can then read your sticker packs from the Application: the pictures, pack names, emoji and the words on the stickers. When you add stickers to a pack later, WhatsApp can read those too. What WhatsApp does with them, and with stickers you send, is covered by WhatsApp's own privacy policy. We do not receive them.</li>
+          <li><strong>Long screenshots.</strong> Screenshots are compared and joined on your device. If you use the option to hide names and phone numbers, text is found on your device as described in Section 5.</li>
+          <li><strong>Greeting cards.</strong> The message, name and photo you add stay on your device until you share the card.</li>
         </ul>
       </section>
 
@@ -458,6 +467,9 @@
         <div class="table-wrap"><table><thead><tr><th>AI tool</th><th>What it looks for or changes</th><th>Technology on your device</th></tr></thead><tbody>
           <tr><td>Remove background, cut-outs, subject background blur</td><td>Separates people, pets and objects from the background</td><td>Google ML Kit</td></tr>
           <tr><td>Auto-fit faces, Find faces</td><td>Finds where faces are, to frame or hide them</td><td>Google ML Kit</td></tr>
+          <tr><td>ID photo</td><td>Finds where the face is, and separates the person from the background if you change it</td><td>Google ML Kit</td></tr>
+          <tr><td>Stickers</td><td>Separates people, pets and objects from the background</td><td>Google ML Kit</td></tr>
+          <tr><td>Hide text in long screenshots</td><td>Finds where text is, and which text looks like a name or phone number</td><td>Google ML Kit</td></tr>
           <tr><td>Find text</td><td>Finds where text is, and which lines look private (such as phone numbers), to hide them</td><td>Google ML Kit</td></tr>
           <tr><td>Retouch</td><td>Finds the outline of faces, eyes and lips to smooth skin, brighten eyes or whiten teeth</td><td>Google ML Kit</td></tr>
           <tr><td>Art styles</td><td>Repaints the photo, and finds faces to keep them natural</td><td>Magenta style model, Google ML Kit</td></tr>
@@ -473,7 +485,7 @@
           <li>Face positions and outlines are used in your device's memory to apply the edit. They are not sent to us and we do not keep a database of them.</li>
         </ul>
         <h3>C. Text in photos</h3>
-        <p>The "Find text" tool reads text in the photo on your device to find its position and to suggest lines that look private. The words are not saved by the tool, not sent to us and not included in analytics.</p>
+        <p>The "Find text" tool, and the option to hide text in long screenshots, read text in the picture on your device to find its position and to suggest lines that look private. The words are not saved by the tools, not sent to us and not included in analytics.</p>
         <h3>D. Technical data sent by Google ML Kit</h3>
         <p>ML Kit does not send your photos or the results to Google. However, ML Kit does send Google limited technical data so that Google can measure, fix and improve it and detect misuse. This includes:</p>
         <ul>
@@ -490,9 +502,9 @@
 
       <section>
         <h2><span class="sec-num">06</span> Information Collected Automatically</h2>
-        <p>The Application uses Google services that collect technical data. This data does not include your name or your photos, but it can include identifiers for your device or installation, which some laws treat as personal data. Collection by the Firebase services starts when you open the Application.</p>
+        <p>The Application uses Google services that collect technical data. This data does not include your name or your photos, but it can include identifiers for your device or installation, which some laws treat as personal data. Where the law requires consent, sections A to C and the notification token in section D start only after you agree in the consent message, and stop if you withdraw your consent. Elsewhere they start when you open the Application.</p>
         <h3>A. Device record (Firebase Cloud Firestore)</h3>
-        <p>When you open the Application, we store a small device record containing:</p>
+        <p>When you open the Application, and you have agreed where consent is required, we store a small device record containing:</p>
         <ul>
           <li>Device manufacturer and model, and screen size and density.</li>
           <li>Android version and API level.</li>
@@ -509,8 +521,8 @@
         <h3>D. Notifications, settings and app integrity</h3>
         <ul>
           <li><strong>Firebase Cloud Messaging</strong> uses a notification token to deliver messages. The Application subscribes to a general "all users" topic.</li>
-          <li><strong>Firebase Remote Config</strong> uses an installation identifier and app and device information to deliver settings.</li>
-          <li><strong>Firebase App Check with Google Play Integrity</strong> checks that requests come from a genuine copy of the Application.</li>
+          <li><strong>Firebase Remote Config</strong> uses an installation identifier and app and device information to deliver settings, such as a required update. It works without consent, because the Application needs it.</li>
+          <li><strong>Firebase App Check with Google Play Integrity</strong> checks that requests come from a genuine copy of the Application. It also works without consent, for security.</li>
         </ul>
         <h3>E. Advertising (Google AdMob)</h3>
         <p>See Section 9.</p>
@@ -524,7 +536,7 @@
           <tr><td><code>AD_ID</code> and the Android ad services permissions</td><td>Advertising and measuring ads</td><td>No, but you can control it (see Section 10)</td></tr>
           <tr><td>Other technical permissions added by Google services (such as <code>WAKE_LOCK</code>)</td><td>Receiving notifications and measuring installs</td><td>No, Android grants them</td></tr>
         </tbody></table></div>
-        <p>The Application does not ask for access to your camera, microphone, contacts or precise location. You can turn notifications off at any time in Android settings.</p>
+        <p>The Application does not ask for access to your camera, microphone, contacts, music library or precise location. You can turn notifications off at any time in Android settings.</p>
       </section>
 
       <section>
@@ -538,7 +550,7 @@
           <li><strong>To show ads</strong>, which keep the Application free.</li>
           <li><strong>To protect the Application</strong> from abuse, and to meet legal duties.</li>
         </ol>
-        <p><strong>Legal bases (EEA, UK and Switzerland).</strong> We rely on consent for personalized advertising and for other processing where the law requires consent, on our legitimate interests in running, securing and improving the Application, and on legal obligations where they apply.</p>
+        <p><strong>Legal bases (EEA, UK and Switzerland).</strong> We rely on consent for personalized advertising, for usage data (analytics, crash and performance reports, the device record and the notification token) and for other processing where the law requires consent, on our legitimate interests in running, securing and improving the Application, and on legal obligations where they apply.</p>
         <p>We do not use the data to make automated decisions that have legal or similarly significant effects on you.</p>
       </section>
 
@@ -552,8 +564,8 @@
       <section>
         <h2><span class="sec-num">10</span> Your Advertising Choices</h2>
         <ul>
-          <li><strong>Consent message.</strong> In regions where it is required, Google's User Messaging Platform (UMP) can show a consent message when you open the Application, where you can accept or manage ad choices.</li>
-          <li><strong>Changing your consent later.</strong> Clear the Application's storage in Android settings, or reinstall it, and the consent message can be shown again. This also removes your saved settings and the project files used to edit old creations. Your exported images stay in your gallery.</li>
+          <li><strong>Consent message.</strong> In regions where it is required, Google's User Messaging Platform (UMP) can show a consent message when you open the Application, where you can accept or manage ad choices. Where consent is needed, the Application does not request ads until you have answered. It collects usage data (Section 6, A to C) only if you accept. If you refuse, or do not accept Google or one of the purposes for storing information on your device, personalized ads, measuring ads, statistics or improving services, it collects no usage data and you receive no notifications from us.</li>
+          <li><strong>Changing your consent later.</strong> Where this choice is required, open <strong>Settings</strong> in the Application and tap <strong>Ad privacy choices</strong> to change or withdraw your consent at any time.</li>
           <li><strong>Advertising ID.</strong> You can reset or delete your Advertising ID, or turn off ad personalization, in your device's Android or Google settings, under Ads.</li>
         </ul>
         <p>You will still see ads if you choose non-personalized ads, but they will be less relevant to you.</p>
@@ -590,13 +602,14 @@
       <section>
         <h2><span class="sec-num">14</span> How Long Information Is Kept, and How to Delete It</h2>
         <div class="table-wrap"><table><thead><tr><th>Information</th><th>How long it is kept</th></tr></thead><tbody>
-          <tr><td>Exported images</td><td>On your device until you delete them. They stay after you uninstall the Application</td></tr>
+          <tr><td>Exported images, videos and PDFs</td><td>On your device until you delete them. They stay after you uninstall the Application</td></tr>
           <tr><td>Project files, AI results and settings</td><td>On your device until they are cleaned up, you clear the Application's storage, or you uninstall it</td></tr>
+          <tr><td>Sticker packs</td><td>In the Application's private storage until you delete the pack, clear the Application's storage or uninstall it. Stickers that WhatsApp has already copied or sent are managed in WhatsApp</td></tr>
           <tr><td>Device record in Firestore</td><td>Until it is replaced by another device of the same kind, or we delete it, including when you ask</td></tr>
           <tr><td>Crash reports</td><td>90 days, after which Google starts removing them</td></tr>
           <tr><td>Analytics, performance, advertising and ML Kit data</td><td>For the periods set by Google for each service</td></tr>
         </tbody></table></div>
-        <p><strong>To delete data on your device</strong>, delete images in "My Creations" or your gallery, and clear the Application's storage or uninstall it.</p>
+        <p><strong>To delete data on your device</strong>, delete images and videos in "My Creations" or your gallery, delete PDFs in your files app, and clear the Application's storage or uninstall it.</p>
         <p><strong>To ask us to delete the device record</strong>, email us your phone model and Android version. We need these because the Application has no accounts and we do not know who you are.</p>
       </section>
 
@@ -636,7 +649,7 @@
           <tr><td>App activity</td><td><span class="badge badge-yes">YES</span></td><td>Analytics, advertising</td></tr>
           <tr><td>App info and performance</td><td><span class="badge badge-yes">YES</span></td><td>Crash reports, diagnostics, analytics</td></tr>
         </tbody></table></div>
-        <p>Data used for advertising may be shared with Google's advertising partners. If you email us, we receive your email address and what you write, and use it only to reply and handle your request.</p>
+        <p>Data used for advertising may be shared with Google's advertising partners. If you email us, or use the feedback form, which opens your own email app, we receive your email address, what you write and any screenshot you attach. The form also adds your phone model, Android version and app version, which you can remove before sending. We use this only to reply, handle your request and improve the Application.</p>
       </section>
 
       <section>
