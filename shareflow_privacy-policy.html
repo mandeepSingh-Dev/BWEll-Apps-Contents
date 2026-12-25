@@ -5,42 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ShareFlow Privacy Policy</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.6 system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
-         color: #1f2937; background: #fafaf9; }
-  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .25rem; }
-  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
-  a { color: #0e7c74; }
-  .date { color: #5b6472; margin-top: 0; }
-  .scroll { overflow-x: auto; }
-  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-  th, td { text-align: left; vertical-align: top; padding: .6rem .75rem .6rem 0; border-bottom: 1px solid #d9dcd8; }
+  :root { color-scheme: light dark; --bg: #f5f7f7; --card: #ffffff; --text: #0e1b1d; --soft: #4a5a5d;
+          --brand: #0e7c74; --line: #d5dbde; --tint: #cdefe9; --on-tint: #00201d; }
+  * { box-sizing: border-box; }
+  body { font: 16px/1.65 system-ui, -apple-system, Roboto, sans-serif; margin: 0; color: var(--text);
+         background: var(--bg); overflow-wrap: break-word; }
+  header { color: #fff; background: #0e1b1d;
+           background-image: radial-gradient(circle at 90% 0%, rgba(94,234,212,.5), transparent 45%),
+                             radial-gradient(circle at 5% 110%, rgba(59,130,246,.5), transparent 50%),
+                             linear-gradient(135deg, #0e1b1d, #0b4a46); }
+  header div { max-width: 46rem; margin: 0 auto; padding: 2.25rem 1.25rem 2.5rem; }
+  header svg { display: block; width: 56px; height: 56px; margin-bottom: 1.25rem; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 .6rem; color: var(--brand); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+            padding: 1.25rem 1.25rem .5rem; margin: 0 0 1rem; }
+  section.short { background: var(--tint); border-color: transparent; color: var(--on-tint); }
+  section.short h2 { color: inherit; }
+  p, ul { margin: 0 0 .9rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .45rem; }
+  li::marker { color: var(--brand); }
+  a { color: var(--brand); }
+  .date { color: #a7f3e4; margin: 0; }
+  .scroll { overflow-x: auto; margin-bottom: .9rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .93rem; }
+  th, td { text-align: left; vertical-align: top; padding: .6rem .75rem .6rem 0; border-bottom: 1px solid var(--line); }
   @media (prefers-color-scheme: dark) {
-    body { color: #e5e7eb; background: #121417; }
-    a { color: #5ec4ba; }
-    .date { color: #9ca3af; }
-    th, td { border-color: #33383f; }
+    :root { --bg: #121417; --card: #1d2023; --text: #e3e7e8; --soft: #bec8ca; --brand: #5eead4;
+            --line: #3f484a; --tint: #00504a; --on-tint: #a7f3e4; }
   }
 </style>
 </head>
 <body>
+<header><div>
+<svg viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".5" stop-color="#0E7C74"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient></defs><rect width="56" height="56" rx="16" fill="url(#g)"/><path transform="translate(10 10) scale(1.5)" d="M7,9.5c0,-2.5 2,-4.5 4.5,-4.5H17M14.5,2.5L17,5l-2.5,2.5M17,14.5c0,2.5 -2,4.5 -4.5,4.5H7M9.5,21.5L7,19l2.5,-2.5" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <h1>ShareFlow Privacy Policy</h1>
-<p class="date">Effective date: 13 December 2026</p>
-
+<p class="date">Effective date: 25 December 2026</p>
+</div></header>
+<main>
+<section>
 <p>This policy covers the Android app <strong>ShareFlow – Smart File Sharing</strong>, published by
 Bramwell Tech, Delhi, India (“we”).</p>
+</section>
 
+<section class="short">
 <h2>The short version</h2>
 <ul>
-  <li>Your files go directly from device to device over your Wi-Fi or hotspot. They never reach us or a cloud service.</li>
+  <li>Your files go directly from device to device over your Wi-Fi, a hotspot or a direct connection between
+      two phones. They never reach us or a cloud service.</li>
   <li>There is no account, and the app doesn’t ask for your name, email or phone number.</li>
   <li>The app shows ads from Google AdMob and uses Google Analytics for usage statistics. These Google services
       collect some data, described below. You can turn the statistics off.</li>
   <li>Transfers are <strong>not encrypted</strong>. Use ShareFlow on networks you trust.</li>
 </ul>
+</section>
 
+<section>
 <h2>Files you send and receive</h2>
-<p>ShareFlow sends only the files you pick. Its File Manager lists the files ShareFlow saved and, if you choose your own
+<p>ShareFlow sends only what you pick: files, folders, installed apps, text and, if you switch it on, your contacts. Its File Manager lists the files ShareFlow saved and, if you choose your own
 folder for received files, the files in that folder. We have no access to your files or their names.</p>
 <ul>
   <li><strong>Phone to phone:</strong> files are sent only after the receiving phone accepts. A receiver can choose to
@@ -48,10 +72,35 @@ folder for received files, the files in that folder. We have no access to your f
   <li><strong>Phone and computer:</strong> you approve the computer once on your phone. Until the connection ends, its
       browser can download the files you added for it and upload files to your phone without asking again for each
       file.</li>
+  <li><strong>Text and links:</strong> text you exchange with a connected computer goes directly to it. It is not saved
+      in ShareFlow and is cleared when the connection ends.</li>
 </ul>
+</section>
+
+<section>
+<h2>Contacts</h2>
+<p>ShareFlow reads your contacts only when you use “Move to a new phone”, turn on the Contacts switch and allow
+access. It then writes all contacts on this phone, with the details saved in them, into one file
+in the app’s private storage, where it is replaced the next time and deleted when you clear the app’s data or uninstall
+the app. The file is sent only when you send it, directly to the phone you chose. It never
+reaches us or Google’s ad and statistics services, and ShareFlow does not change your contacts. You can take the
+permission back in Android’s settings at any time.</p>
+</section>
+
+<section>
+<h2>Installed apps</h2>
+<p>If you open “Installed apps” to send an app, ShareFlow reads the list of apps you installed, on your phone only,
+so you can choose. The list is not sent to anyone. Only the apps you choose are sent, without
+their data or sign-in. A received app is installed only after you tap Install and confirm in Android.</p>
+</section>
+
+<section>
+<h2>Local network</h2>
 <p>Data on the local network is sent over plain HTTP. Someone who can monitor that network could see a transfer’s
 contents, so avoid public networks for private files.</p>
+</section>
 
+<section>
 <h2>What other devices can see</h2>
 <ul>
   <li><strong>While you are receiving:</strong> devices on the same network can see your device name, device type and a
@@ -65,13 +114,17 @@ contents, so avoid public networks for private files.</p>
 <p>You can change the device name in Settings. It starts as your phone’s model name.</p>
 <p>For a computer connection, your phone stores one cookie in the computer’s browser. It only keeps that connection open,
 is not used for tracking, and lasts at most four hours or until you press Disconnect on the page.</p>
+</section>
 
+<section>
 <h2>What is stored on your phone</h2>
 <ul>
   <li><strong>Transfer history:</strong> file names, sizes, types and checksums, links to the files you picked
       and to the received files, the
       other device’s name (for a computer, its browser and system), how the devices were connected, times and results.</li>
   <li><strong>Phones you exchanged files with:</strong> name, model, app version, random ID and last contact.</li>
+  <li><strong>Favourite phones:</strong> the phone’s name, ID and a key that lets it connect without a code. The key is
+      stored encrypted. Removing the favourite deletes it.</li>
   <li><strong>Settings</strong>, your current file selection, the app’s random ID and your answers to the consent
       form.</li>
 </ul>
@@ -81,7 +134,9 @@ uninstall the app. Either of those deletes everything listed here.</p>
 <p>Received files are yours. Deleting history does not delete them. Files in the Download folder, or in a folder you
 chose, also stay after you uninstall the app. On Android 8 and 9, files saved in the app’s own folder are removed
 with the app.</p>
+</section>
 
+<section>
 <h2>Data collected by Google services in the app</h2>
 <p>These services need the internet. File transfers don’t.</p>
 <div class="scroll">
@@ -101,6 +156,11 @@ with the app.</p>
     <td>Understanding how the app is used and where it fails</td>
   </tr>
   <tr>
+    <td>Firebase Cloud Messaging (push notifications)</td>
+    <td>An ID created for this installation, and basic app and device details such as the app version</td>
+    <td>Delivering our news about the app as notifications. You can turn notifications off in Android’s settings</td>
+  </tr>
+  <tr>
     <td>Google User Messaging Platform (consent form)</td>
     <td>Your consent choices and the technical data needed to show the right form</td>
     <td>Asking for and remembering consent</td>
@@ -115,7 +175,9 @@ we don’t use analytics data for ads.</p>
 <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that
 use our services</a> and its <a href="https://policies.google.com/privacy">Privacy Policy</a>. We don’t sell your
 data, and we share it with no one beyond the services above, except if the law requires it.</p>
+</section>
 
+<section>
 <h2>Your choices</h2>
 <ul>
   <li><strong>Usage statistics:</strong> these are on unless you turn off “Share usage statistics” in Settings. Regions
@@ -127,15 +189,27 @@ data, and we share it with no one beyond the services above, except if the law r
       differs by phone).</li>
   <li><strong>Without internet</strong> the app still transfers files, and these services receive nothing.</li>
 </ul>
+</section>
 
+<section>
 <h2>Permissions</h2>
 <ul>
   <li><strong>Camera:</strong> only to scan a QR code. Pictures are not saved or sent.</li>
   <li><strong>Local network</strong> (Android 17 and newer, shown there as nearby devices): to connect to devices on your network.</li>
-  <li><strong>Notifications:</strong> optional, to show transfer progress and tell you about incoming files.</li>
+  <li><strong>Notifications:</strong> optional, to show transfer progress and tell you about incoming files and news
+      about the app.</li>
+  <li><strong>Contacts:</strong> optional, only to move your contacts to a new phone, as described above.</li>
+  <li><strong>Nearby devices</strong> (Android 13 and newer): only when you tap “Connect directly”, to connect two phones
+      without a shared network. It is not used to find your location.</li>
+  <li><strong>Location</strong> (Android 12 and older): Android asks for this instead of Nearby devices for the same direct
+      connection. ShareFlow does not read, store or send where you are.</li>
+  <li><strong>Install unknown apps:</strong> optional, only to install an app you received, after you confirm it.</li>
 </ul>
-<p>ShareFlow does not ask for access to all your files, your contacts or your location.</p>
+<p>ShareFlow does not ask for access to all your files. You can refuse any permission, and everything that does not need
+it keeps working.</p>
+</section>
 
+<section>
 <h2>If you contact us</h2>
 <p>“Contact support” in Settings opens a draft in your own email app, with the app version in the subject. You decide
 whether to send it. If you do, we receive your email address and what you wrote, and use them only to answer you.
@@ -143,31 +217,45 @@ We delete the messages when you ask us to.</p>
 <p>Google Play may also show us crash reports and combined installation figures, depending on your Android and Google
 settings. This policy page is hosted by GitHub, which may log visitors’ IP addresses under its own
 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+</section>
 
+<section>
 <h2>How long data is kept</h2>
 <p>We run no server of our own, so we hold no copy of your files or history. Google Analytics deletes user-level data
 no later than 14 months after you last used the app; combined statistics without individual records may be kept longer. Google keeps AdMob
 data as described in its Privacy Policy.</p>
+</section>
 
+<section>
 <h2>Security</h2>
 <p>Each connection needs a one-time code or QR code that expires after five minutes. An idle connection ends after ten
 minutes, and every connection ends after four hours at most. Other devices can reach only the files you share. Received files from phones are checked for damage before they are saved as complete. Data sent to
 Google is encrypted in transit. As stated above, transfers between your devices are not.</p>
+</section>
 
+<section>
 <h2>Your rights</h2>
 <p>Depending on where you live, you may have the right to access, correct, delete or limit the use of your personal
 data, to withdraw consent, and to complain to a data protection authority. Because we have no accounts, we usually
 can’t tell which statistics belong to you. Send requests and complaints about your data to the
 address below, and we will help as far as we can.</p>
+</section>
 
+<section>
 <h2>Children</h2>
 <p>ShareFlow is not directed at children under 13, and we don’t knowingly collect personal data from them. If you
 believe a child has given us such data, contact us.</p>
+</section>
 
+<section>
 <h2>Changes</h2>
 <p>If this policy changes, we will publish the new version on this page with a new date.</p>
+</section>
 
+<section>
 <h2>Contact</h2>
 <p>Bramwell Tech<br>Delhi, India<br><a href="mailto:mandeepsinghsaggu2@gmail.com">mandeepsinghsaggu2@gmail.com</a></p>
+</section>
+</main>
 </body>
 </html>
